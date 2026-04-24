@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLB Tư Vấn Tâm Lý Học Đường Quỳnh Lưu 4</title>
+    <style>
+.banner {
+    background-color: lightcyan !important;
+    background-size: cover;
+    padding-top: 12rem;
+    padding-bottom: 10rem;
+    text-align:  center !important;
+    color: lightcyan !important;
+}
+        
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        header {
+             background: linear-gradient(135deg, #d32f2f 0%, #b71c1c 100%);
+                  color: white;
+            text-align: center;
+            padding: 50px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        header h1 { margin: 0; font-size: 2rem; letter-spacing: 1px; }
+
+        nav {
+            background-color: #2c3e50;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 15px;
+            display: block;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        nav ul li a:hover { background-color: #e74c3c; }
+
+        main {
+            max-width: 900px;
+            margin: 25px auto;
+            padding: 0 15px;
+        }
+
+        section {
+            background: white;
+            margin-bottom: 30px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            border-top: 5px solid #d32f2f;
+        }
+
+        h2 {
+            color: #d32f2f;
+            font-size: 1.6rem;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h3 { color: #1565c0; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+
+        .highlight-box {
+            background-color: #fffde7;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px dashed #fbc02d;
+            font-style: italic;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        .story-container {
+            background-color: #fdf2f2;
+            padding: 25px;
+            border-radius: 12px;
+            line-height: 1.9;
+            text-align: justify;
+        }
+
+        .bank-info {
+            background: linear-gradient(to right, #e3f2fd, #ffffff);
+            padding: 30px;
+            border-radius: 15px;
+            border: 2px solid #1976d2;
+            text-align: center;
+        }
+
+        .stk-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #d32f2f;
+            display: block;
+            margin: 15px 0;
+            letter-spacing: 2px;
+        }
+
+        .form-group { margin-bottom: 18px; text-align: left; }
+        label { display: block; font-weight: bold; margin-bottom: 8px; color: #555; }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 1rem;
+        }
+        input:focus { border-color: #d32f2f; outline: none; background-color: #fff8f8; }
+
+        button {
+            background-color: #2e7d32;
+            color: white;
+            padding: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #2c3e50;
+            color: #bdc3c7;
+        }
+
+        ul li { margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <header class="banner">
+        <h1> CLB TƯ VẤN TÂM LÝ HỌC ĐƯỜNG QUỲNH LƯU 4</h1>
+        <p class="slogan">“Lắng nghe để thấu hiểu – Chia sẻ để trưởng thành.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#trang-chu">🏠 Trang chủ</a></li>
+             <li><a href="#gioi-thieu">🏠 Giới thiệu </a></li>
+             <li><a href="#muc-tieu">🎯 Mục tiêu</a></li>
+            <li><a href="#hoat-dong">📅 Hoạt động</a></li>
+            <li><a href="#dang-ky">✍️ Đăng ký</a></li>
+            <li><a href="#lien-he">☎ Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="trang-chu">
+            <h2>🏠 Trang chủ</h2>
+            <p><strong>Thông điệp yêu thương của Câu lạc bộ Tư vấn tâm lý học đường Quynh Lưu 4:</strong></p>
+            <div class="highlight-box">
+                “Mỗi học sinh đều có những câu chuyện riêng, và CLB Tư vấn Tâm lý học đường Quỳnh Lưu 4 luôn trân trọng từng câu chuyện đó, đồng hành cùng bạn để biến những áp lực thành động lực và giúp bạn trưởng thành hơn mỗi ngày.”
+            </div>
+           
+     
+        </section>
+
+        <section id="gioi-thieu">
+            <h2>ℹ️ Giới thiệu Câu lạc bộ</h2>
+            <h3>📍 Giới thiệu Câu lạc bộ tư vấn tâm lý học đường</h3>
+            <p>CLB Tư vấn Tâm lý học đường được thành lập với mong muốn trở thành điểm tựa tinh thần cho học sinh trong môi trường học tập. Đây là nơi các bạn có thể thoải mái bày tỏ cảm xúc, chia sẻ những áp lực hay băn khoăn mà không lo bị phán xét. Thông qua các hoạt động tư vấn, lắng nghe và kết nối, CLB giúp học sinh hiểu rõ bản thân hơn, biết cách đối mặt với khó khăn và xây dựng một lối sống tích cực, cân bằng hơn.</p>
+
+           <style>
+    .gallery-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 10px;
+        font-family: Arial, sans-serif;
+    }
+    .top-row {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); 
+        gap: 15px;
+        margin-bottom: 15px;
+    }
+
+    .top-row img {
+        width: 100%;
+        height: 250px; 
+        object-fit: cover; 
+        border-radius: 8px;
+        border: 1px solid #ddd;
+    }
+    .bottom-row {
+        width: 100%;
+    }
+    .bottom-row img {
+        width: 100%;
+        height: auto; 
+        display: block;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+    }
+    @media (max-width: 768px) {
+        .top-row {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+<div class="gallery-container">
+    
+    <div class="top-row">
+        <img src="anhtvtl/toadam2.jpg" alt ="Hoạt động 1">
+        <img src="anhtvtl/toadam3.jpg" alt="Hoạt động 2">
+        <img src="anhtvtl/toadam5.jpg" alt="Hoạt động 3">
+    </div>
+
+
+</div>
+            <h3>👥 Đối tượng và cách thức tham gia:</h3>
+            <ul>
+                <li>🎒 Đối tượng: Tất cả những ai đang cần một nơi để nói, hoặc những ai có trái tim ấm áp muốn học cách lắng nghe và giúp đỡ người khác.</li>
+                <li>👨‍🏫 Lời mời gọi: "Đừng giữ nỗi lòng một mình, hãy để chúng mình đồng hành cùng bạn."</li>
+            </ul>
+           <h3>🔥 Slogan hoạt động:</h3>
+            <p style="font-weight: bold; color: #d32f2f; text-align: center; font-size: 1.4rem;">"Healing your soul, Brightening your school."</p>
+        </section>
+         <section id="muc-tieu">
+            <h2>🎯 Mục tiêu hoạt động</h2>
+            <h3>🗨️ Giá trị cốt lõi</h3>
+            <p><strong>Bảo mật :</strong> Mọi câu chuyện tại CLB đều được giữ kín tuyệt đối.</p>
+            <p><strong>Không phán xét :</strong> CLB là nơi bạn được là chính mình, mọi cảm xúc đều được tôn trọng.</p>
+            <p><strong>Thấu cảm :</strong> CLB luôn lắng nghe bằng trái tim và đặt mình vào vị trí của người khác.</p>
+
+            <h3>🪽 Sứ mệnh và tầm nhìn ( Lý do CLB tồn tại)</h3>
+            <p><strong>Điểm tựa tinh thần:</strong> Là nơi lắng nghe, thấu hiểu và chia sẻ những áp lực về học tập, thi cử hay các mối quan hệ bạn bè, gia đình.</p>
+            <p><strong>Xóa bỏ rào cản:</strong> Thay đổi nhận thức của học sinh về sức khỏe tâm thần, giúp việc tìm kiếm sự trợ giúp tâm lý trở nên gần gũi và không còn là điều gì đó "đáng sợ" hay "ngại ngùng".</p>
+            <p><strong>Xây dựng cộng đồng văn minh:</strong> Hướng tới một môi trường học đường hạnh phúc, nơi mỗi cá nhân đều được tôn trọng và yêu thương.</p>
+
+        </section>
+
+
+        <section id="hoat-dong">
+            <h2>Các hoạt động chính:</h2>
+            
+            <h3>💪 <strong>Phá vỡ định kiến "Có bệnh mới cần tư vấn" </strong></h3>
+            <p style="font-weight: bold; color: #d32f2f; text-align: center; font-size: 1.4rem;">
+        <p> Sự hưởng ứng mạnh mẽ nhất thể hiện ở việc học sinh tìm đến CLB không chỉ khi gặp khủng hoảng, mà ngay cả khi họ muốn tối ưu hóa bản thân, tìm hiểu về hướng nghiệp hoặc đơn giản là muốn học cách quản lý thời gian. CLB trở thành một "thói quen lành mạnh" thay vì một "phòng khám bệnh".</p>
+             <div class="image-gallery">
+    <div class="image-item">
+        <img src="anhtvtl/toadam1.jpg" alt="hello ">
+        <p class="img-caption">"Workshop" Kỹ năng kiềm chế cảm xúc</p>
+    </div>
+    <div class="image-item">
+        <img src="anhtvtl/toadam4.jpg" alt="TEAM trực tiếp đến vùng lũ nghệ an">
+        <p class="img-caption">Sự hướng ứng của các bạn học sinh </p>
+    </div>
+    <div class="image-item">
+        <img src="anhtvtl/toadamlop.jpg" alt="Trao quà cứu trợ">
+        <p class="img-caption">Góc nhìn đa chiều về an toàn giao thông</p>
+    </div>
+</div>
+<style>
+.image-gallery {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.image-item {
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+}
+
+.image-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; 
+    border-radius: 10px;
+    border: 2px solid #ddd;
+}
+
+.img-caption {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 5px;
+    font-style: italic;
+}
+</style>
+
+            <h3>🗣️Tiếng nói của người trong cuộc</h3>
+            <ul>
+                <li>Sự hưởng ứng còn nằm ở việc chính các bạn học sinh trở thành những "đại sứ tâm lý". Khi thấy bạn bè mình tham gia và thay đổi tích cực, các bạn khác sẽ cảm thấy tự tin và an toàn hơn để mở lòng. Đây là hiệu ứng lan tỏa (ripple effect) giúp xóa tan sự e dè ban đầu.</li>
+            </ul>
+
+  <h3> Nhu cầu về một "khoảng lặng" giữa áp lực học tập : </h3>
+            <ul>
+                <li>Trong bối cảnh áp lực đồng trang lứa và kỳ vọng từ gia đình ngày càng lớn, học sinh đang có xu hướng chủ động tìm kiếm các không gian an toàn (safe spaces). Sự tham gia đông đảo vào các buổi Workshop hay các chiến dịch truyền thông online của CLB chính là câu trả lời rõ nhất cho việc các bạn đang rất khát khao được lắng nghe và được thấu hiểu.</li>
+            </ul>
+
+            <h3>Biến tâm lý học thành "xu hướng" tích cực</h3>
+            <ul>
+                <li> Sự hưởng ứng mạnh mẽ nhất thể hiện ở việc học sinh tìm đến CLB không chỉ khi gặp khủng hoảng, mà ngay cả khi họ muốn tối ưu hóa bản thân, tìm hiểu về hướng nghiệp hoặc đơn giản là muốn học cách quản lý thời gian. CLB trở thành một "thói quen lành mạnh" thay vì một "phòng khám bệnh".
+ </li>
+            </ul>
+             <div class="image-gallery">
+    <div class="image-item">
+        <img src="anhtvtl/tuvanhs1.jpg" alt="hinh anh hien mau ">
+        <p class="img-caption"> Tư vấn học sinh 1 </p>
+    </div>
+    <div class="image-item">
+        <img src="anhtvtl/tuvanhs2.jpg" alt="Những con người cùng đi hiến máu">
+        <p class="img-caption"> Tư vấn học sinh 2 </p>
+    </div>
+    <style>
+    .image-gallery {
+        display: flex;
+        justify-content: center;        /* Căn giữa toàn bộ */
+        gap: 25px;                      /* Khoảng cách giữa 2 ảnh */
+        margin-top: 30px;
+        flex-wrap: wrap;                /* Cho phép xuống dòng khi màn hình nhỏ */
+    }
+
+    .image-item {
+        flex: 0 0 auto;                 /* Không giãn ảnh */
+        text-align: center;
+        max-width: 320px;               /* Giới hạn chiều rộng */
+    }
+
+    .image-item img {
+        width: 100%;
+        height: 380px;                  /* ← Chiều cao lớn để ảnh trông DỌC */
+        object-fit: cover;              /* Cắt ảnh để giữ dáng dọc */
+        border-radius: 12px;
+        border: 2px solid #ddd;
+    }
+
+    .img-caption {
+        font-size: 0.95rem;
+        color: #555;
+        margin-top: 10px;
+        font-style: italic;
+    }
+</style>
+   
+                <div class="highlight-box">
+                "Chúng mình hiểu rằng, việc bước chân vào phòng tư vấn vốn là một quyết định đầy can đảm. Nhưng nhìn những nụ cười nhẹ nhõm của các bạn sau mỗi buổi trò chuyện, nhìn sự hưởng ứng nhiệt tình của cả trường trong các tuần lễ sức khỏe tinh thần, chúng mình biết rằng: Tìm kiếm sự hỗ trợ không phải là yếu đuối, đó là sự dũng cảm để trở nên hạnh phúc hơn."
+            </div>
+           
+</div>
+
+        </section>
+
+        <section id="dang-ky">
+            <h2>✍️ Đăng ký tham gia</h2>
+<form id="submit-to-google-sheet">
+    <div class="form-group">
+        <label>👤 Họ và tên:</label>
+        <input type="text" name="name" placeholder="Họ và tên đầy đủ của bạn" required>
+    </div>
+    <div class="form-group">
+        <label>🏫 Lớp / Đơn vị:</label>
+        <input type="text" name="class" placeholder="nhập lớp-đơn vị. VD:12A3-quỳnh lưu 4">
+    </div>
+    <div class="form-group">
+        <label>📞 Số điện thoại:</label>
+        <input type="tel" name="phone" placeholder="Số điện thoại của bạn" required>
+    </div>
+    <div class="form-group">
+        <label>📧 Email:</label>
+        <input type="email" name="email" placeholder="Email của bạn">
+    </div>
+    <div class="form-group">
+        <label>📝 Đặt lịch tư vấn :</label>
+        <textarea name="message" placeholder="Hãy đặt lịch tư vấn của bạn tại đây"></textarea>
+    </div>
+     <label>📩 Nội dung :</label>
+        <textarea name="noidung" placeholder="Vấn đề bạn gặp phải "></textarea>
+    </div>
+   <button type="submit">💬 Gửi qua Zalo</button>
+</form>
+
+        </section>
+
+<section id="lien-he" style="padding: 20px; font-family: Arial, sans-serif;">
+    <div class="contact-box" style="
+        max-width: 700px; 
+        margin: 0 auto; 
+        border: 1px solid #e0e0e0; 
+        border-radius: 15px; 
+        padding: 30px; 
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        background-color: #ffffff;">
+        
+        <h2 style="text-align: center; color: #d32f2f; margin-top: 0;">☎ LIÊN HỆ BAN THAM VẤN</h2>
+        
+        <p style="line-height: 1.6; color: #444; text-align: center;">
+            💌 Mỗi cảm xúc đều đáng được lắng nghe. Nếu bạn đang gặp áp lực hay có những tâm tư khó nói, 
+            đội ngũ thầy cô luôn sẵn sàng đồng hành cùng bạn.
+        </p>
+
+   </div>
+        <div class="teacher-info" style="margin-top: 25px;">
+            <div style="display: flex; align-items: center; margin-bottom: 20px; padding: 10px; background: #fff5f5; border-radius: 10px;">
+                <div style="font-size: 2rem; margin-right: 15px;">👩‍🏫</div>
+                <div>
+                    <strong style="color: #d32f2f;">Cô Nguyễn Thị Quý</strong><br>
+                    <span style="font-size: 0.9rem; color: #666;">Trưởng ban Tư vấn tâm lý - Hotline: <strong>0976.600.468</strong></span>
+                </div>
+            </div>
+
+            <div style="display: block; align-items: center; margin-bottom: 20px; padding: 10px; background: #f0f7ff; border-radius: 10px;">
+                <div style="font-size: 2rem; margin-right: 15px;"></div>
+                <div>
+                    <strong style="color: #1976d2;">👨‍🏫Thầy Nguyễn Trung Kiên</strong><br>
+                    <span style="font-size: 0.9rem; color: #666;">Thành viên tư vấn tâm lý -  Hotline: <strong>0988.640.217</strong></span>
+                </div>
+                <div>
+                    <strong style="color: #1976d2;">👩‍🏫Cô Nguyễn Thị Lý</strong><br>
+                    <span style="font-size: 0.9rem; color: #666;">Thành viên tư vấn tâm lý -  Hotline: <strong>0962.505.857</strong></span>
+                </div>
+                 
+                 <div>
+                    <strong style="color: #1976d2;">👩‍🏫 Cô Đinh Thị Liễu</strong><br>
+                    <span style="font-size: 0.9rem; color: #666;">Thành viên tư vấn tâm lý -  Hotline: <strong>0986.567.522</strong></span>
+              </div>
+            
+              <div>
+                    <strong style="color: #1976d2;">👩‍🏫 Cô Hồ Thị Thúy Hưng</strong><br>
+                    <span style="font-size: 0.9rem; color: #666;">Thành viên tư vấn tâm lý -  Hotline: <strong>0979.771.430</strong></span>
+                </div>  
+                
+                 <div>
+                   <strong style="color: #1976d2;">👩‍🏫 Cô Hồ Thị Mận </strong><br>
+                    <span style="font-size: 0.9rem; color: #666;">Thành viên tư vấn tâm lý -  Hotline: <strong>0369.426.849</strong></span>
+                </div> 
+               
+                 <div>
+                    <strong style="color: #1976d2;">👩‍🏫 Cô Nguyễn Thị Nghĩa</strong><br>
+                    <span style="font-size: 0.9rem; color: #666;">Thành viên tư vấn tâm lý -  Hotline: <strong>0986.074.909</strong></span>
+                </div>
+              
+                
+            </div>
+        </div>
+
+        <div style="text-align: center; margin: 20px 0;">
+            <p style="font-style: italic; color: #888; font-size: 0.9rem;">
+                📍 Địa điểm: Phòng Tham vấn học đường (Tầng 2 - Tòa nhà A4)
+            </p>
+            <a href="#" style="display: inline-block; padding: 12px 25px; background: #d32f2f; color: white; text-decoration: none; border-radius: 25px; font-weight: bold; transition: 0.3s;">
+            
+            </a>
+        </div>
+<div style="text-align: center; margin-top: 20px; border-radius: 10px; overflow: hidden;">
+       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3767.6705579648346!2d105.54145660975495!3d19.209586247692236!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31376db439216525%3A0x7402d4b8f20887d!2zVHLGsOG7nW5nIFRydW5nIGjhu41jIFBo4buVIHRow7RuZyBRdeG7s25oIEzGsHUgNA!5e0!3m2!1svi!2sus!4v1776387846793!5m2!1svi!2sus"   
+       width="100%" 
+        height="300" 
+        style="border:0; display: block; margin: 0 auto;" 
+        allowfullscreen="" 
+        loading="lazy">
+    </iframe>
+</div>
+        </div>
+    </div>
+</section>
+
+<footer style="margin-top: 50px; padding: 30px 10px; text-align: center; background-color: #8B0000; color: #f1f1f1; font-size: 0.9rem; line-height: 1.5; border-top: 1px solid #ddd;">
+<p style="margin: 5px 0;">Copyright © 2026 Câu Lạc Bộ Tư Vấn Tâm Lý Học Đường Quỳnh Lưu 4</p>
+    <p style="margin: 5px 0; font-weight: bold;">Sản phẩm thực hành Tin học 12A3 - 36</p>
+</footer>
+<script>
+const form = document.getElementById('submit-to-google-sheet');
+
+form.addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const name = form.name.value;
+    const lop = form.class.value;
+    const phone = form.phone.value;
+    const email = form.email.value;
+    const message = form.message.value;
+    const noidung = form.noidung.value;
+
+    const text = 
+`ĐĂNG KÝ TƯ VẤN TÂM LÝ
+-------------------------
+Họ tên: ${name}
+Lớp: ${lop}
+SĐT: ${phone}
+Email: ${email}
+Lịch đặt đăng ký tư vấn: ${message}
+Nội dung: ${noidung}
+`;
+
+    // Copy vào clipboard
+    navigator.clipboard.writeText(text);
+
+    alert("Nội dung đã được copy! Nhấn OK để mở Zalo và dán gửi.");
+
+    // Mở Zalo
+    window.open("https://zalo.me/0379773156", "_blank");
+});
+</script>
+
+
+</body>
+</html>
